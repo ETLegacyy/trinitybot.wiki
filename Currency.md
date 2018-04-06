@@ -11,4 +11,5 @@ You can do `*profile` and it will show your profile and you also can do `*profil
 It also has a subcommand, which is `*profile bio <content>` and the character limit is 250, it also supports, emojis, bold, italic and underline.
 
 **Example:** `*profile bio Hey, I'm ETLegacy, developer of Trinity.`
+
 this will set your bio to: `Hey, I'm ETLegacy, developer of Trinity.`
