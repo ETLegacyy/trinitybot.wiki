@@ -3,3 +3,5 @@ Autorole is a thing on Trinity. This will give users a role when they first join
 **Example:** `*autorole role Users`
 
 Users will be set, and it will be given to new members.
+
+You also disable it by doing `*autorole disable`m
