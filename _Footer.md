@@ -1,4 +1,4 @@
-<div>class="boxed-group-inner wiki-auxiliary-content  markdown-body">
+<div class="boxed-group-inner wiki-auxiliary-content  markdown-body">
 
 <h3>Trinity</h3>
 
