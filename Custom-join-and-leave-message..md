@@ -16,5 +16,4 @@ The join/leave message is replaced by the specified arguments.
 
 <h2>Examples</h2>
 
-Input: `Hey {user.mention}, welcome to {guild.name}! Read #rules!`
-Output: `Hey @ETLegacy™#9999, welcome to my server! Read #rules!`
+Input: `Hey {user.mention}, welcome to {guild.name}! Read #rules!`\nOutput: `Hey @ETLegacy™#9999, welcome to my server! Read #rules!`
