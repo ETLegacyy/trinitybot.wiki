@@ -1,0 +1,1 @@
+In Trinity, we have our own currency system. We also have `*profile` and you can modify your own profile, in the profile it shows how many reputation points you got and how current ![](https://cdn.discordapp.com/emojis/430496525987348530.png?v=1)
